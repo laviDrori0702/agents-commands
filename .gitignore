@@ -1,0 +1,33 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node dependencies and build outputs
+node_modules/
+dist/
+build/
+coverage/
+
+# Logs and runtime artifacts
+*.log
+log/
+logs/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
